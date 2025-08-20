@@ -1,0 +1,17 @@
+D:\EvaluationApi\EvaluationApi.Service\bin\Debug\net8.0\EvaluationApi.Service.deps.json
+D:\EvaluationApi\EvaluationApi.Service\bin\Debug\net8.0\EvaluationApi.Service.dll
+D:\EvaluationApi\EvaluationApi.Service\bin\Debug\net8.0\EvaluationApi.Service.pdb
+D:\EvaluationApi\EvaluationApi.Service\bin\Debug\net8.0\EvaluationApi.Common.dll
+D:\EvaluationApi\EvaluationApi.Service\bin\Debug\net8.0\EvaluationApi.Models.dll
+D:\EvaluationApi\EvaluationApi.Service\bin\Debug\net8.0\EvaluationApi.Common.pdb
+D:\EvaluationApi\EvaluationApi.Service\bin\Debug\net8.0\EvaluationApi.Models.pdb
+D:\EvaluationApi\EvaluationApi.Service\obj\Debug\net8.0\EvaluationApi.Service.csproj.AssemblyReference.cache
+D:\EvaluationApi\EvaluationApi.Service\obj\Debug\net8.0\EvaluationApi.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\EvaluationApi\EvaluationApi.Service\obj\Debug\net8.0\EvaluationApi.Service.AssemblyInfoInputs.cache
+D:\EvaluationApi\EvaluationApi.Service\obj\Debug\net8.0\EvaluationApi.Service.AssemblyInfo.cs
+D:\EvaluationApi\EvaluationApi.Service\obj\Debug\net8.0\EvaluationApi.Service.csproj.CoreCompileInputs.cache
+D:\EvaluationApi\EvaluationApi.Service\obj\Debug\net8.0\Evaluati.00EC88E1.Up2Date
+D:\EvaluationApi\EvaluationApi.Service\obj\Debug\net8.0\EvaluationApi.Service.dll
+D:\EvaluationApi\EvaluationApi.Service\obj\Debug\net8.0\refint\EvaluationApi.Service.dll
+D:\EvaluationApi\EvaluationApi.Service\obj\Debug\net8.0\EvaluationApi.Service.pdb
+D:\EvaluationApi\EvaluationApi.Service\obj\Debug\net8.0\ref\EvaluationApi.Service.dll

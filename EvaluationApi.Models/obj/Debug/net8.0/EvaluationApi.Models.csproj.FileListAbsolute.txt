@@ -1,0 +1,14 @@
+D:\EvaluationApi\EvaluationApi.Models\bin\Debug\net8.0\EvaluationApi.Models.deps.json
+D:\EvaluationApi\EvaluationApi.Models\bin\Debug\net8.0\EvaluationApi.Models.runtimeconfig.json
+D:\EvaluationApi\EvaluationApi.Models\bin\Debug\net8.0\EvaluationApi.Models.dll
+D:\EvaluationApi\EvaluationApi.Models\bin\Debug\net8.0\EvaluationApi.Models.pdb
+D:\EvaluationApi\EvaluationApi.Models\obj\Debug\net8.0\EvaluationApi.Models.csproj.AssemblyReference.cache
+D:\EvaluationApi\EvaluationApi.Models\obj\Debug\net8.0\EvaluationApi.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\EvaluationApi\EvaluationApi.Models\obj\Debug\net8.0\EvaluationApi.Models.AssemblyInfoInputs.cache
+D:\EvaluationApi\EvaluationApi.Models\obj\Debug\net8.0\EvaluationApi.Models.AssemblyInfo.cs
+D:\EvaluationApi\EvaluationApi.Models\obj\Debug\net8.0\EvaluationApi.Models.csproj.CoreCompileInputs.cache
+D:\EvaluationApi\EvaluationApi.Models\obj\Debug\net8.0\EvaluationApi.Models.dll
+D:\EvaluationApi\EvaluationApi.Models\obj\Debug\net8.0\refint\EvaluationApi.Models.dll
+D:\EvaluationApi\EvaluationApi.Models\obj\Debug\net8.0\EvaluationApi.Models.pdb
+D:\EvaluationApi\EvaluationApi.Models\obj\Debug\net8.0\EvaluationApi.Models.genruntimeconfig.cache
+D:\EvaluationApi\EvaluationApi.Models\obj\Debug\net8.0\ref\EvaluationApi.Models.dll

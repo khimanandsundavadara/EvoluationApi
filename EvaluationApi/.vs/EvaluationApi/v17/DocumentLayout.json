@@ -1,0 +1,282 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\EvaluationApi\\EvaluationApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A73F4CD-9864-49B1-9C6D-D3C6665CAA31}|EvaluationApi.csproj|d:\\evaluationapi\\evaluationapi\\controllers\\workoutsessioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A73F4CD-9864-49B1-9C6D-D3C6665CAA31}|EvaluationApi.csproj|solutionrelative:controllers\\workoutsessioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4CC2C5-76AF-4A73-9FA4-3A18C1CF5A87}|..\\EvaluationApi.Service\\EvaluationApi.Service.csproj|d:\\evaluationapi\\evaluationapi.service\\repository\\implementations\\workoutsessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4CC2C5-76AF-4A73-9FA4-3A18C1CF5A87}|..\\EvaluationApi.Service\\EvaluationApi.Service.csproj|d:\\evaluationapi\\evaluationapi.service\\repository\\interfaces\\iworkoutsessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A73F4CD-9864-49B1-9C6D-D3C6665CAA31}|EvaluationApi.csproj|d:\\evaluationapi\\evaluationapi\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A73F4CD-9864-49B1-9C6D-D3C6665CAA31}|EvaluationApi.csproj|solutionrelative:controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A73F4CD-9864-49B1-9C6D-D3C6665CAA31}|EvaluationApi.csproj|d:\\evaluationapi\\evaluationapi\\helper\\httpstatuscodeextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A73F4CD-9864-49B1-9C6D-D3C6665CAA31}|EvaluationApi.csproj|solutionrelative:helper\\httpstatuscodeextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35819F01-8914-4DD9-9BC1-8DFD85A74FF8}|..\\EvaluationApi.Models\\EvaluationApi.Models.csproj|d:\\evaluationapi\\evaluationapi.models\\models\\workoutsession\\workout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35819F01-8914-4DD9-9BC1-8DFD85A74FF8}|..\\EvaluationApi.Models\\EvaluationApi.Models.csproj|d:\\evaluationapi\\evaluationapi.models\\models\\mappingprofiles\\workoutsessionprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A73F4CD-9864-49B1-9C6D-D3C6665CAA31}|EvaluationApi.csproj|d:\\evaluationapi\\evaluationapi\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A73F4CD-9864-49B1-9C6D-D3C6665CAA31}|EvaluationApi.csproj|solutionrelative:middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35819F01-8914-4DD9-9BC1-8DFD85A74FF8}|..\\EvaluationApi.Models\\EvaluationApi.Models.csproj|d:\\evaluationapi\\evaluationapi.models\\models\\requestmodels\\workoutsessionrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A73F4CD-9864-49B1-9C6D-D3C6665CAA31}|EvaluationApi.csproj|d:\\evaluationapi\\evaluationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A73F4CD-9864-49B1-9C6D-D3C6665CAA31}|EvaluationApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35819F01-8914-4DD9-9BC1-8DFD85A74FF8}|..\\EvaluationApi.Models\\EvaluationApi.Models.csproj|d:\\evaluationapi\\evaluationapi.models\\models\\workoutsession\\workoutsessiondbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35819F01-8914-4DD9-9BC1-8DFD85A74FF8}|..\\EvaluationApi.Models\\EvaluationApi.Models.csproj|d:\\evaluationapi\\evaluationapi.models\\models\\responsemodels\\workoutsessionresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2411D4-9B60-415A-812C-1DD0E283E3F2}|..\\EvaluationApi.Common\\EvaluationApi.Common.csproj|d:\\evaluationapi\\evaluationapi.common\\statusenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35819F01-8914-4DD9-9BC1-8DFD85A74FF8}|..\\EvaluationApi.Models\\EvaluationApi.Models.csproj|d:\\evaluationapi\\evaluationapi.models\\models\\commonmodel\\searchrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35819F01-8914-4DD9-9BC1-8DFD85A74FF8}|..\\EvaluationApi.Models\\EvaluationApi.Models.csproj|d:\\evaluationapi\\evaluationapi.models\\models\\spdbcontext\\workoutsessionspcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35819F01-8914-4DD9-9BC1-8DFD85A74FF8}|..\\EvaluationApi.Models\\EvaluationApi.Models.csproj|d:\\evaluationapi\\evaluationapi.models\\models\\spdbcontext\\storeprocedureresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HttpStatusCodeExtensions.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi\\Helper\\HttpStatusCodeExtensions.cs",
+              "RelativeDocumentMoniker": "Helper\\HttpStatusCodeExtensions.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi\\Helper\\HttpStatusCodeExtensions.cs",
+              "RelativeToolTip": "Helper\\HttpStatusCodeExtensions.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAuwCcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T09:29:40.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorkoutSessionController.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi\\Controllers\\WorkoutSessionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WorkoutSessionController.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi\\Controllers\\WorkoutSessionController.cs",
+              "RelativeToolTip": "Controllers\\WorkoutSessionController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwCYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T06:55:25.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BaseController.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "Controllers\\BaseController.cs",
+              "ViewState": "AgIAADcBAAAAAAAAAAAuwD0BAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T06:54:25.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WorkoutSessionRepository.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi.Service\\Repository\\Implementations\\WorkoutSessionRepository.cs",
+              "RelativeDocumentMoniker": "..\\EvaluationApi.Service\\Repository\\Implementations\\WorkoutSessionRepository.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi.Service\\Repository\\Implementations\\WorkoutSessionRepository.cs",
+              "RelativeToolTip": "..\\EvaluationApi.Service\\Repository\\Implementations\\WorkoutSessionRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAgwCIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T06:46:33.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IWorkoutSessionRepository.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi.Service\\Repository\\Interfaces\\IWorkoutSessionRepository.cs",
+              "RelativeDocumentMoniker": "..\\EvaluationApi.Service\\Repository\\Interfaces\\IWorkoutSessionRepository.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi.Service\\Repository\\Interfaces\\IWorkoutSessionRepository.cs",
+              "RelativeToolTip": "..\\EvaluationApi.Service\\Repository\\Interfaces\\IWorkoutSessionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T07:54:02.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WorkoutSessionProfile.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\MappingProfiles\\WorkoutSessionProfile.cs",
+              "RelativeDocumentMoniker": "..\\EvaluationApi.Models\\Models\\MappingProfiles\\WorkoutSessionProfile.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\MappingProfiles\\WorkoutSessionProfile.cs",
+              "RelativeToolTip": "..\\EvaluationApi.Models\\Models\\MappingProfiles\\WorkoutSessionProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T06:20:49.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Workout.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\WorkoutSession\\Workout.cs",
+              "RelativeDocumentMoniker": "..\\EvaluationApi.Models\\Models\\WorkoutSession\\Workout.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\WorkoutSession\\Workout.cs",
+              "RelativeToolTip": "..\\EvaluationApi.Models\\Models\\WorkoutSession\\Workout.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T06:27:18.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Middlewares\\ExceptionMiddleware.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "Middlewares\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswCwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:22:20.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WorkoutSessionRequestModel.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\RequestModels\\WorkoutSessionRequestModel.cs",
+              "RelativeDocumentMoniker": "..\\EvaluationApi.Models\\Models\\RequestModels\\WorkoutSessionRequestModel.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\RequestModels\\WorkoutSessionRequestModel.cs",
+              "RelativeToolTip": "..\\EvaluationApi.Models\\Models\\RequestModels\\WorkoutSessionRequestModel.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T07:43:54.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwGIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:26:05.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WorkoutSessionDbContext.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\WorkoutSession\\WorkoutSessionDbContext.cs",
+              "RelativeDocumentMoniker": "..\\EvaluationApi.Models\\Models\\WorkoutSession\\WorkoutSessionDbContext.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\WorkoutSession\\WorkoutSessionDbContext.cs",
+              "RelativeToolTip": "..\\EvaluationApi.Models\\Models\\WorkoutSession\\WorkoutSessionDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T06:27:27.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WorkoutSessionResponseModel.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\ResponseModels\\WorkoutSessionResponseModel.cs",
+              "RelativeDocumentMoniker": "..\\EvaluationApi.Models\\Models\\ResponseModels\\WorkoutSessionResponseModel.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\ResponseModels\\WorkoutSessionResponseModel.cs",
+              "RelativeToolTip": "..\\EvaluationApi.Models\\Models\\ResponseModels\\WorkoutSessionResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T07:44:01.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StatusEnum.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi.Common\\StatusEnum.cs",
+              "RelativeDocumentMoniker": "..\\EvaluationApi.Common\\StatusEnum.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi.Common\\StatusEnum.cs",
+              "RelativeToolTip": "..\\EvaluationApi.Common\\StatusEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T07:25:29.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SearchRequestModel.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\CommonModel\\SearchRequestModel.cs",
+              "RelativeDocumentMoniker": "..\\EvaluationApi.Models\\Models\\CommonModel\\SearchRequestModel.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\CommonModel\\SearchRequestModel.cs",
+              "RelativeToolTip": "..\\EvaluationApi.Models\\Models\\CommonModel\\SearchRequestModel.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwEMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T07:18:30.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WorkoutSessionSpContext.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\SpDbContext\\WorkoutSessionSpContext.cs",
+              "RelativeDocumentMoniker": "..\\EvaluationApi.Models\\Models\\SpDbContext\\WorkoutSessionSpContext.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\SpDbContext\\WorkoutSessionSpContext.cs",
+              "RelativeToolTip": "..\\EvaluationApi.Models\\Models\\SpDbContext\\WorkoutSessionSpContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T06:52:21.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StoreProcedureResult.cs",
+              "DocumentMoniker": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\SpDbContext\\StoreProcedureResult.cs",
+              "RelativeDocumentMoniker": "..\\EvaluationApi.Models\\Models\\SpDbContext\\StoreProcedureResult.cs",
+              "ToolTip": "D:\\EvaluationApi\\EvaluationApi.Models\\Models\\SpDbContext\\StoreProcedureResult.cs",
+              "RelativeToolTip": "..\\EvaluationApi.Models\\Models\\SpDbContext\\StoreProcedureResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T06:52:19.64Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
